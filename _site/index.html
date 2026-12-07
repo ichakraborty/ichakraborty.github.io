@@ -24,7 +24,6 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&family=Noto+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <link href="/css/fontawesome.all.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet">
   <link href="/css/bulma.min.css" rel="stylesheet">
   <link href="/css/index.css" rel="stylesheet">
@@ -32,6 +31,41 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
   <script defer src="/js/fontawesome.all.min.js"></script>
   <script src="/js/index.js"></script>
+  <style>
+    body, .content, .content.is-normal { font-size: 18px; }
+    @media screen and (max-width: 768px) {
+      body, .content, .content.is-normal { font-size: 16px; }
+    }
+    /* Keep the introduction and content sections aligned on desktop. */
+    @media screen and (min-width: 1024px) {
+      .hero .hero-body.container.is-max-desktop {
+        width: 100%;
+        max-width: 1248px;
+      }
+      .section > .container.is-max-desktop {
+        max-width: 1152px;
+      }
+      .hero .hero-body > .columns {
+        align-items: stretch;
+      }
+      .hero .hero-body > .columns > .column.is-4 {
+        position: relative;
+        flex: none;
+        width: 36%;
+      }
+      .hero .hero-body > .columns > .column.is-4 > .portrait {
+        position: absolute;
+        inset: 0.75rem;
+        margin: 0;
+      }
+      .hero .hero-body .portrait img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 40%;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -50,13 +84,11 @@
           <h1 class="title">
             <b>Hello, I'm Isha Chakraborty</b>
           </h1>
-          <div class="content has-text-justified">
+          <div class="content is-normal has-text-justified">
             <p>Welcome to my website! I’m Isha Chakraborty. I am working on my Ph.D from <a href="https://eceweb.rice.edu/">Rice University</a> 
 where I work with <a href="https://ashu.rice.edu/">Ashutosh Sabharwal</a> and 
 <a href="https://www.guhabalakrishnan.com/">Guha Balakrishnan</a>. 
-I’m interested in the intersection of machine learning and digital health. 
-I recently won the National Institute of Health + National Library of Medicine’s Gulf Coast Consortia’s Predoctoral fellowship to fully fund my PhD with Biomedical Informatics &amp; Data Science training, 
-collaborating with the Baylor College of Medicine, Neurology and Neurosurgery.</p>
+I am a National Library of Medicine Predoctoral Fellow in Biomedical Informatics and Data Science. My research lies at the intersection of machine learning, multimodal sensing, and digital health. I develop computational methods to characterize human health from longitudinal, real-world data, including video, audio, and wearable sensor measurements. My current research focuses on developing clinically informed machine learning methods for motor and non-motor assessment in neurological disorders, in collaboration with Baylor College of Medicine.</p>
 
 <p>Before Rice, I attended the <a href="https://www.caltech.edu/">California Institute of Technology (Caltech)</a> for my undergrad, studying computer science and information &amp; data science, 
 where I was advised by <a href="https://www.countablethoughts.com/">Prof. Adam Blank</a> and worked with <a href="https://pachterlab.github.io/">Prof. Lior Pachter</a> 
@@ -94,7 +126,28 @@ I’ve also worked in industry as an intern at Amazon, in the Alexa Devices org 
     </div>
   </section>
 
-  <!-- News. -->
+  <!-- Recent News. -->
+  <div class="hr">
+    <div class="container">
+      <hr>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Recent News</h2>
+      <div class="content is-normal">
+        <ul>
+          <li><strong>Nov 2026:</strong> We submitted one paper to CVPR 2027!</li>
+          <li><strong>Nov 2026:</strong> We submitted an abstract to IAPRD 2027.</li>
+          <li><strong>Aug 2026:</strong> Our co-first-author <a href="https://mental.jmir.org/2026/1/e94819/">systematic review on digital markers for passive remote monitoring of bipolar disorder</a> was published in <em>JMIR Mental Health</em>.</li>
+          <li><strong>May 2025:</strong> Our work on automated motor severity assessment in Parkinson’s disease was selected for a Spotlight oral presentation at the World Congress on Parkinson’s Disease and Related Disorders (IAPRD) 2025. The <a href="https://doi.org/10.1016/j.parkreldis.2025.107383">conference abstract</a> was published in <em>Parkinsonism &amp; Related Disorders</em>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights. -->
   <div class="hr">
     <div class="container">
       <hr>
@@ -125,7 +178,7 @@ I’ve also worked in industry as an intern at Amazon, in the Alexa Devices org 
                 </div>
               </div>
               <div class="content highlight-description">
-                Selected as a Spotlight submission at the World Congress on Parkinson's Disease and Related Disorders Conference earlier this year!
+                Selected as a Spotlight submission at the World Congress on Parkinson's Disease and Related Disorders Conference in May 2025!
               </div>
             </div>
           </div>
@@ -169,6 +222,19 @@ I’ve also worked in industry as an intern at Amazon, in the Alexa Devices org 
   <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3">Publications</h2>
+      <div class="content is-normal">
+        <p>
+          <a href="https://mental.jmir.org/2026/1/e94819/"><strong>Digital Markers for Passive Remote Monitoring of Bipolar Disorder: Systematic Review</strong></a><br>
+          Thomas P. Kutcher*, <strong>Isha Chakraborty*</strong>, Kristin Kostick-Quenet, Akane Sano, Nidal Moukaddam, Jeffrey A. Herron, Wayne K. Goodman, Sameer A. Sheth, Ashutosh Sabharwal, Nicole R. Provenza<br>
+          <em>JMIR Mental Health</em>, 2026.<br>
+          * Equal contribution (co-first authors).
+        </p>
+        <p>
+          <a href="https://doi.org/10.1016/j.parkreldis.2025.107383"><strong>Novel Deep Learning Models for Automatic Assessment of Motor Disease Severity in Parkinson’s Disease</strong></a><br>
+          <strong>Isha Chakraborty</strong>, Kaitlyn Trushenski, Salman S. Khan, Allie Reynolds, Abdul Y. Yilmaz, Guha Balakrishnan, Nora Vanegas-Arroyave, Ashu Sabharwal<br>
+          <em>Parkinsonism &amp; Related Disorders</em>, 2025. Conference abstract; IAPRD 2025 Spotlight oral presentation.
+        </p>
+      </div>
 
       
     </div>
